@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>おしごと研究所｜しごらぼ — 働く人のモヤモヤを、研究やデータをもとに図解</title>
+<meta name="description" content="転職・人間関係・モチベーションで悩む人へ。働く人のモヤモヤを、心理学・組織論・キャリア研究をもとに図解するメディア「おしごと研究所｜しごらぼ」。">
+<meta property="og:title" content="おしごと研究所｜しごらぼ">
+<meta property="og:description" content="働く人のモヤモヤを、研究やデータをもとに図解！明日を変えたい人はフォロー。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23fff7e8'/%3E%3Cpath d='M28 72V52M50 72V38M72 72V26' stroke='%231d3557' stroke-width='11' stroke-linecap='round'/%3E%3Ccircle cx='72' cy='20' r='8' fill='%23e63946'/%3E%3C/svg%3E">
+<style>
+:root{
+  --cream:#fff7e8; --paper:#fffdf7; --navy:#1d3557; --blue:#2a6fdb;
+  --yellow:#ffd23f; --red:#e63946; --ink:#22304a; --muted:#5b6b82;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);
+  background:var(--cream);background-image:radial-gradient(#f0dfba 1.6px,transparent 1.7px);background-size:26px 26px;line-height:1.75}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px 72px}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0 8px;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.logo-mark{width:52px;height:52px;background:var(--paper);border:3px solid var(--navy);border-radius:14px;
+  box-shadow:4px 4px 0 var(--yellow);display:grid;place-items:center}
+.logo b{font-size:21px;letter-spacing:.02em;display:block;line-height:1.25}
+.logo span{font-size:12px;color:var(--muted);letter-spacing:.18em}
+nav a{color:var(--navy);text-decoration:none;font-weight:700;font-size:14px;margin-left:18px}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{margin-top:26px;background:var(--paper);border:3px solid var(--navy);border-radius:26px;
+  box-shadow:8px 8px 0 var(--navy);padding:44px 34px 38px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-14px;left:44px;width:130px;height:34px;background:rgba(255,210,63,.75);
+  transform:rotate(-3deg);border-left:2px dashed rgba(29,53,87,.25);border-right:2px dashed rgba(29,53,87,.25)}
+.eyebrow{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;
+  padding:4px 14px;border-radius:999px;letter-spacing:.08em}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.35;color:var(--navy);margin:20px 0 14px;font-weight:900}
+.marker{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 92%,transparent 92%);padding:0 2px}
+.lead{font-size:17px;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:900;font-size:16px;padding:15px 26px;border-radius:999px;
+  border:3px solid var(--navy);transition:transform .12s ease,box-shadow .12s ease}
+.btn-main{background:var(--red);color:#fff;box-shadow:0 5px 0 var(--navy)}
+.btn-sub{background:#fff;color:var(--navy);box-shadow:0 5px 0 var(--navy)}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--navy)}
+.note{font-size:13px;color:var(--muted);margin-top:16px}
+section{margin-top:56px}
+h2{font-size:clamp(23px,4.5vw,30px);color:var(--navy);font-weight:900;margin:0 0 6px}
+.sec-lead{color:var(--muted);margin:0 0 22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--paper);border:3px solid var(--navy);border-radius:20px;padding:24px 22px;box-shadow:5px 5px 0 rgba(29,53,87,.9)}
+.card .tag{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.1em;padding:2px 10px;border-radius:999px;border:2px solid var(--navy)}
+.tag-y{background:var(--yellow)} .tag-b{background:#cfe2ff} .tag-r{background:#ffd6da}
+.card h3{margin:14px 0 8px;font-size:19px;color:var(--navy);line-height:1.5}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+.step{background:var(--paper);border:3px solid var(--navy);border-radius:20px;padding:22px;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-16px;left:18px;width:34px;height:34px;
+  background:var(--blue);color:#fff;font-weight:900;border:3px solid var(--navy);border-radius:50%;display:grid;place-items:center}
+.step h3{margin:12px 0 6px;color:var(--navy);font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.banner{margin-top:56px;background:var(--navy);color:#fff;border-radius:26px;padding:40px 34px;text-align:center;box-shadow:8px 8px 0 var(--yellow)}
+.banner h2{color:#fff}
+.banner p{color:#d7e3f5;margin:8px 0 26px}
+.banner .btn-main{border-color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.45)}
+.sns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{margin-top:64px;border-top:2px dashed rgba(29,53,87,.35);padding-top:24px;color:var(--muted);font-size:14px}
+footer a{color:var(--navy)}
+.foot-links a{margin-right:18px;font-weight:700;text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+@media(max-width:560px){.hero{padding:38px 22px 30px}.btn{width:100%;text-align:center}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="./" aria-label="おしごと研究所 しごらぼ トップ">
+    <span class="logo-mark" aria-hidden="true">
+      <svg width="34" height="34" viewBox="0 0 100 100"><path d="M28 78V54M50 78V38M72 78V26" stroke="#1d3557" stroke-width="12" stroke-linecap="round"/><circle cx="72" cy="18" r="9" fill="#e63946"/></svg>
+    </span>
+    <span><b>おしごと研究所｜しごらぼ</b><span>SHIGOLAB</span></span>
+  </a>
+  <nav aria-label="メインナビゲーション">
+    <a href="#themes">テーマ</a>
+    <a href="check/">モヤモヤ診断</a>
+    <a href="#about">運営者</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <span class="eyebrow">働く人のモヤモヤを図解するメディア</span>
+  <h1>その「しんどい」、<br><span class="marker">あなたのせいだけ</span>じゃないかもしれない。</h1>
+  <p class="lead">働く人のモヤモヤを、研究やデータをもとに図解！</p>
+  <p class="sub">転職・人間関係・モチベーションで悩む人へ。心理学・組織論・キャリア研究の知見から、「なぜそう感じるのか」の仕組みを短い動画と図解で届けます。</p>
+  <div class="cta-row">
+    <a class="btn btn-main" href="check/">3分で仕事モヤモヤ診断 →</a>
+    <a class="btn btn-sub" href="https://www.tiktok.com/@how_xxx_was_created" target="_blank" rel="noopener">TikTokで動画を見る</a>
+  </div>
+  <p class="note">診断は無料・登録不要。結果はブラウザの中だけで判定し、回答が送信されることはありません。</p>
+</div>
+
+<section id="themes">
+  <h2>こんなモヤモヤを扱います</h2>
+  <p class="sec-lead">動画で扱ったテーマの一部です。気になるものからどうぞ。</p>
+  <div class="cards">
+    <article class="card">
+      <span class="tag tag-y">入社数か月</span>
+      <h3>だんだん頑張れなくなってきた</h3>
+      <p>入社直後の高揚が落ち着く「ハネムーン・ハングオーバー効果」。頑張れないのは、社不だからとは限らない。</p>
+    </article>
+    <article class="card">
+      <span class="tag tag-b">月曜日</span>
+      <h3>休日に寝ても、月曜がしんどい</h3>
+      <p>回復を左右するのは睡眠時間だけじゃない。仕事から気持ちが離れる「心理的デタッチメント」の話。</p>
+    </article>
+    <article class="card">
+      <span class="tag tag-r">モチベーション</span>
+      <h3>給料が上がっても、すぐ物足りない</h3>
+      <p>良い変化に慣れてしまう「快楽適応」。満足が続かない仕組みと、次に効く燃料の探し方。</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>しごらぼの使い方</h2>
+  <p class="sec-lead">動画で気づいて、診断で整理して、次の一歩を決める。</p>
+  <div class="steps">
+    <div class="step"><h3>動画で「あるある」に出会う</h3><p>TikTok・Instagramで、仕事の悩みの仕組みを1分前後で図解します。</p></div>
+    <div class="step"><h3>診断でモヤモヤを整理する</h3><p>今のしんどさが、環境・回復・成長のどこに寄っているかをチェックします。</p></div>
+    <div class="step"><h3>合う選択肢を比べる</h3><p>続ける・休む・変える。それぞれに合うサービスや学びを、条件つきで紹介します。</p></div>
+  </div>
+</section>
+
+<div class="banner">
+  <h2>明日を変えたい人は、フォロー。</h2>
+  <p>モヤモヤが晴れるかもしれないきっかけを、週3本の図解動画で届けます。</p>
+  <div class="sns">
+    <a class="btn btn-main" href="https://www.tiktok.com/@how_xxx_was_created" target="_blank" rel="noopener">TikTokをフォロー</a>
+    <a class="btn btn-sub" href="https://www.instagram.com/how_xx_was_created/" target="_blank" rel="noopener">Instagramを見る</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2>運営者について</h2>
+  <p class="sec-lead">おしごと研究所｜しごらぼは、House of Japan が運営するメディアです。働く人の悩みを、研究やデータをもとに図解し、続けるか・変えるかを考える材料を提供します。</p>
+  <p class="sec-lead">当サイトでは、紹介するサービスの一部にアフィリエイト広告（PR）を含む場合があります。広告を含むページには、その旨を明記します。紹介する内容は、条件や対象者をあわせて記載し、成果を保証するものではありません。</p>
+</section>
+</main>
+
+<footer>
+  <div class="foot-links">
+    <a href="check/">仕事モヤモヤ診断</a>
+    <a href="privacy/">プライバシーポリシー</a>
+    <a href="mailto:info.tokyo.com@gmail.com">お問い合わせ</a>
+  </div>
+  <p>© 2026 おしごと研究所｜しごらぼ（運営：House of Japan）</p>
+</footer>
+</div>
+</body>
+</html>
